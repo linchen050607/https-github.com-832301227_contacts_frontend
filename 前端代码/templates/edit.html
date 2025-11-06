@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>编辑联系人</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>编辑联系人</h1>
+
+    <form method="POST">
+      <input type="text" name="name" value="{{ contact.name }}" required placeholder="姓名" />
+      <input type="text" name="phone" value="{{ contact.phone }}" required placeholder="电话" />
+      <button type="submit">保存修改</button>
+      <a href="{{ url_for('index') }}" class="btn cancel">取消</a>
+    </form>
+  </div>
+</body>
+</html>
